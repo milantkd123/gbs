@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* global.css or index.css */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+    
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.stroke-text 
+{ -webkit-text-stroke: 2px #1e40af; }
+
+@utility bg-blue {
+    @apply bg-[#2872A1]
+}
+@utility bg-dark {
+    @apply bg-[#10367D]
+}
+@utility bg-sky {
+    @apply bg-[#CBDDE9]
+}
+@utility border-blue {
+    @apply border-[#2872A1]
+}
+@utility border-dark {
+    @apply border-[#10367D]
+}
+@utility border-sky {
+    @apply border-[#CBDDE9]
+}
+@utility text-dark {
+    @apply text-[#10367D]
+}
+@utility text-md {
+    @apply text-[16px]
+}
+@utility text-blue {
+    @apply text-[#2872A1]
+}
+@utility text-sky {
+    @apply text-[#CBDDE9]
+}
