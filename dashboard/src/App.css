@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+@utility bg-blue {
+    @apply bg-[#2872A1]
+}
+@utility bg-dark {
+    @apply bg-[#10367D]
+}
+@utility bg-sky {
+    @apply bg-[#CBDDE9]
+}
+@utility text-dark {
+    @apply text-[#10367D]
+}
+@utility text-md {
+    @apply text-[16px]
+}
+@utility text-blue {
+    @apply text-[#2872A1]
+}
+@utility text-sky {
+    @apply text-[#CBDDE9]
+}
